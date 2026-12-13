@@ -33,7 +33,7 @@ AI study tools explain a topic and quiz you, but they never check that you under
 - **The job post sets the route.** Topics and their priority come from the vacancy.
 - **It checks before it teaches.** The tutor probes what you already know, then plans and teaches only the gaps.
 - **Proof, not reading.** A topic passes when you explain it in your own words or find the buggy line in real code.
-- **It comes back.** A passed topic returns for a re-check on a 3, 7, 21, 60 day ladder. A spoken answer climbs a rung, a typed one holds it, and an interview date pulls the next check closer.
+- **It comes back.** A passed topic returns for a re-check on a 3, 7, 21, 60 day ladder. Each pass climbs a rung; typed answers stop at 21 days and only a spoken answer reaches 60. An interview date pulls the next check closer without losing the rung.
 - **The knowledge tree.** Proven topics grow a tree you can walk, with links between related topics.
 
 ![The route on Mac: five topic lines converge on the interview date](media/route.jpg)
@@ -67,4 +67,4 @@ Copied unchanged from the private repos, so they show real code but do not build
 | [`shared-viewmodel/NextViewModel.kt`](samples/shared-viewmodel/NextViewModel.kt) | A shared ViewModel used by iPhone and Mac: one UI state, optimistic «Later» that hides a card while the server write is in flight, and an empty state that is never a blank card |
 | [`shared-viewmodel/NextViewModelTest.kt`](samples/shared-viewmodel/NextViewModelTest.kt) | Its tests in `commonTest`, run on every platform |
 | [`compose-screen/PathScreen.kt`](samples/compose-screen/PathScreen.kt) | The interview plan screen in Compose Multiplatform. The screen never routes: taps go out through `PathActions`, and each host decides where they lead |
-| [`backend/solid.ts`](samples/backend/solid.ts), [`solid.test.ts`](samples/backend/solid.test.ts) | The re-check scheduler on the backend: the day ladder, voice vs typed evidence, and the cap before an interview |
+| [`backend/solid.ts`](samples/backend/solid.ts), [`solid.test.ts`](samples/backend/solid.test.ts) | The re-check scheduler on the backend: the day ladder, voice vs typed evidence, and an interview cap that moves the due date but keeps the rung |
